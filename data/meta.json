@@ -1,7 +1,7 @@
 {
   "lastUpdated": "2026-12-01T06:30:14.377Z",
-  "lastRun": "2026-12-01T06:30:14.377Z",
-  "lastRunSuccess": true,
+  "lastRun": "2026-12-02T04:01:49.862Z",
+  "lastRunSuccess": false,
   "count": 301,
   "source": "https://gimytv.biz",
   "note": "資料由 GitHub Actions 上的爬蟲自動從 Gimy 抓取更新。",
